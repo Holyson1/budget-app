@@ -93,8 +93,10 @@
 	:global(body) { margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #172a24; background: #f3f7f4; }
 	.page-shell { min-height: 100vh; display: grid; place-items: center; padding: 32px 18px; background: radial-gradient(circle at 15% 15%, #e0efe4 0, transparent 32%), #f3f7f4; }
 	.login-card { width: min(100%, 440px); padding: 42px; border: 1px solid #e2ebe4; border-radius: 22px; background: white; box-shadow: 0 22px 60px #183c2b12; }
-	.brand { display: inline-block; margin-bottom: 36px; color: #176b45; font-size: 24px; font-weight: 800; letter-spacing: -1px; text-decoration: none; }
-	.brand span { color: #f0a33b; }
+	.brand { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 36px; color: #176b45; font-size: 24px; font-weight: 800; letter-spacing: -1px; text-decoration: none; }
+	.brand-mark { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 8px; color: #fff !important; background: #253b3a; font-size: 20px; font-weight: 600; letter-spacing: 0; }
+.brand-name { color: #176b45; font-weight: 800; }
+.brand-dot { color: #f0a33b; }
 	.eyebrow { margin: 0 0 9px; color: #498366; font-size: 11px; font-weight: 800; letter-spacing: 1.8px; }
 	h1 { margin: 0; font-size: clamp(26px, 6vw, 32px); letter-spacing: -1px; }
 	.intro { margin: 10px 0 30px; color: #687a71; line-height: 1.55; }
@@ -119,5 +121,6 @@
 	.signup-prompt { margin: 25px 0 0; color: #708078; text-align: center; font-size: 13px; }
 	@media (max-width: 480px) { .login-card { padding: 32px 24px; } }
 </style>
+
 
 
