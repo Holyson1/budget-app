@@ -36,7 +36,7 @@
 
 <main class="page-shell">
 	<section class="login-card" aria-labelledby="login-title">
-		<a class="brand" href="/" aria-label="Pennywise home">Pennywise<span>.</span></a>
+		<a class="brand" href="/" aria-label="Pennywise home"><span class="brand-mark" aria-hidden="true">P</span><span class="brand-name">Pennywise</span><span class="brand-dot">.</span></a>
 		<p class="eyebrow">WELCOME BACK</p>
 		<h1 id="login-title">Log in to your account</h1>
 		<p class="intro">Keep your finances moving in the right direction.</p>
@@ -119,4 +119,5 @@
 	.signup-prompt { margin: 25px 0 0; color: #708078; text-align: center; font-size: 13px; }
 	@media (max-width: 480px) { .login-card { padding: 32px 24px; } }
 </style>
+
 
